@@ -30,7 +30,9 @@ The system uses user input to control a DC motor via a motor driver and external
 The hardware setup consists of an Arduino Uno connected to an L298N motor driver, which controls a DC motor powered by an external DC supply.  
 User input is provided via a potentiometer (for speed control) and a push-button (for motor control).
 
-Refer to the included image for the physical hardware layout.
+The circuit is shown below:
+
+![L298N motor driver circuit](L298N%20Motor%20Driver%20Circuit.jpg)
 
 ## How It Works
 
